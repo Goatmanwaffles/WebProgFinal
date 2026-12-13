@@ -23,7 +23,7 @@ document.getElementById("loginForm").addEventListener("submit", function(event){
 
     if (handleLogin(email, password)){
         loginMessage.textContent = "Login Successful. Redirecting...";
-        window.location.href = "/home.html"
+        window.location.href = "/pages/home.html"
     } else {
         loginMessage.textContent = "Invalid Login, please read the text in front of you";
     }

@@ -20,8 +20,11 @@
         <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
         
         <!--Navbar-->
-        <nav class="navbar md:navbar-expand bg-1">
-            <a class="navbar-brand" href="/pages/home.html">RYUG</a>
+        <nav class="navbar md:navbar-expand bg-1 px-4">
+            <a class="navbar-brand" href="/pages/home.html" style="font-weight: bolder; color: #47c25c; font-size: x-large;">
+                <img alt="logo" width="30" src="/lib/photos/RYUG_Logo.png" class="d-inline-block align-text-center">
+                RYUG
+            </a>
             <button class="btn-icon navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -30,27 +33,105 @@
             <div class="drawer-body">
                 <ul class="navbar-nav">
                 <li class="nav-item">
-                    <a class="nav-link" href="/store.html">View The Selection</a>
+                    <a class="nav-link" href="/pages/store.html">View The Selection</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/deal.html">Get A Deal</a>
+                    <a class="nav-link" href="/pages/deal.html">Get A Deal</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/donate.html">Donate</a>
+                    <a class="nav-link" href="/pages/donate.html">Donate</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/pages/history.html">Our History</a>
                 </li>
                 </ul>
             </div>
         </nav>
 
         <!--Hero Section-->
-        <section class="px-4 py-6 mx-5 text-center">
-            <div>
-                <img src="">
-            </div>
+        <section class="px-4 py-6 mx-4 text-center bg-secondary">
             <header>
-                <h1>RYUG</h1>
-                <p>(Recycle Your Ugly Gifts)</p>
+                <div>
+                    <img src="/lib/photos/RYUG_Logo.png" width=" 180" alt="logo">
+                </div>
+                <div class="d-inline-flex flex-column p-2">
+                    <h1 class="h1 mb-0">RYUG</h1>
+                    <p>(Recycle Your Ugly Gifts)</p>
+                    <p>An online shopping platform for all your unwanted gifts and misfit toys</p>
+                </div>
             </header>
+        </section>
+
+        <!--Store Info Section-->
+        <section id="about" class="container py-5">
+            <h2>About RYUG</h2>
+            <div class="row g-4 py-2 border-top">
+                <article id="whoAreWe">
+                <div class="col-md-4 p-4  h-100 w-75">
+                    <h3 class="h5 fw-bold">Who Are We?</h3>
+                    <p class="text-body-secondary mb-0"> Recycle Your Ugly Gifts (RYUG) is an online platform for reselling your broken, unused, or unwanted gifts. We
+                        believe that one person''s trash can be another's treasure, all it takes is a little discovery and a whole lot of
+                        imagination.
+                    </p>
+                </div>
+                </article>
+
+                <article id="howItWorks">
+                <div class="col-md-4 p-4  h-100 w-75">
+                    <h3 class="h5 fw-bold">How Does It Work?</h3>
+                    <p class="text-body-secondary mb-0">
+                        RYUG's stock is provided through user owned donations and listings, like a online Flea-Market. Users can <a href="/pages/donate.html">donate</a>
+                         their unwanted, broken, or unused items, where they are then sent off to one of our facilities to be reprocessed or sold outright. Sold-As-Is goods
+                          are listed on the market place and profits from their sale are split 50/50 with you! Reprocessed items are sold at a higher markup with the profits
+                           split between all users who donated fairly.
+                    </p>
+                </div>
+                </article>
+
+                <article id="faq">
+                    <div class="accordion w-75 border-top pt-8">
+                        <h3 class="h5 fw-bold">Frequently Asked Questions</h3>
+                        <details class="accordion-item" name="accordionExample" open>
+                            <summary class="accordion-header">
+                                What Can I Donate?
+                            </summary>
+                            <div class="accordion-body">
+                                Anything!
+                            </div>
+                        </details>
+
+                        <details class="accordion-item" name="accordionExample" open>
+                            <summary class="accordion-header">
+                                When Can I Donate?
+                            </summary>
+                            <div class="accordion-body">
+                                Any Time!
+                            </div>
+                        </details>
+
+                        <details class="accordion-item" name="accordionExample" open>
+                            <summary class="accordion-header">
+                                Where Can I Donate?
+                            </summary>
+                            <div class="accordion-body">
+                                Anywhere!
+                            </div>
+                        </details>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="container py-5 text-center">
+            <div class="mt-4">
+                <h3 class="h2 fw-bold fs-5xl">Get Started Below</h3>
+                <div class="justify-content-around">
+                    <a href="/pages/store.html" class="btn mx-8 theme-primary btn-solid btn-styled btn-lg">Check out the Shop</a>
+                    <p>OR</p>
+                    <a href="/pages/donate.html" class="btn mx-8 theme-accent btn-outline btn-styled btn-lg">Donate Now</a>
+                </div>    
+            </div>
         </section>
     </body>
 </html>
