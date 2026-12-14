@@ -2,7 +2,9 @@
     background: transparent;
     border: none;
     padding: 0;
-    perspective: 1000px; 
+    perspective: 1000px;
+    max-width: 225px;
+ 
   }
   
   .discountCard-inner {
@@ -43,4 +45,18 @@
     max-height: 350px;
     overflow-y: auto;
     cursor: pointer;
+}
+
+.map-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 450 / 250;
+}
+
+.map-wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
 }
