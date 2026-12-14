@@ -1,5 +1,5 @@
 // Load Confirmation
-console.log("Script Loaded")
+//console.log("Script Loaded")
 
 // Login Code
 function handleLogin(username, password){
